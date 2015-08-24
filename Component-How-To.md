@@ -1,5 +1,7 @@
 # Component How-To
 
+:construction_worker: Underlying architecture is going to be deprecated and might change... :bowtie:
+
 This document aims to explain how to implement new MDR Components.
 
 ## General
